@@ -1,0 +1,11 @@
+distrito,categoria_problema,total_reportes
+Brooklyn,Fugas,17121
+Bronx,Fugas,14794
+Bronx,Moho,11539
+Queens,Fugas,10243
+Brooklyn,Moho,10198
+Manhattan,Fugas,10014
+Manhattan,Moho,7200
+Queens,Moho,4304
+Staten Island,Fugas,2562
+Staten Island,Moho,795

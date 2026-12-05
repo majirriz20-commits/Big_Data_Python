@@ -1,0 +1,11 @@
+distrito,categoria_problema,promedio_dias,mediana_dias
+Manhattan,Fugas,33.78,9.16
+Bronx,Fugas,21.19,8.26
+Manhattan,Moho,20.32,8.09
+Bronx,Moho,14.05,7.16
+Brooklyn,Fugas,18.59,6.32
+Queens,Moho,13.82,5.93
+Brooklyn,Moho,9.78,5.7
+Queens,Fugas,15.41,4.28
+Staten Island,Moho,5.34,4.19
+Staten Island,Fugas,5.29,0.93

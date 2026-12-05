@@ -1,0 +1,734 @@
+distrito,codigo_postal,categoria_problema,status,total_reportes
+Brooklyn,11226,Fugas,Closed,1810
+Bronx,10458,Fugas,Closed,1297
+Bronx,10457,Fugas,Closed,1235
+Brooklyn,11226,Moho,Closed,1220
+Bronx,10453,Fugas,Closed,1119
+Bronx,10456,Fugas,Closed,1118
+Bronx,10467,Fugas,Closed,1096
+Bronx,10452,Fugas,Closed,1090
+Bronx,10458,Moho,Closed,1065
+Bronx,10468,Fugas,Closed,1010
+Bronx,10457,Moho,Closed,968
+Bronx,10453,Moho,Closed,958
+Bronx,10452,Moho,Closed,942
+Bronx,10456,Moho,Closed,909
+Bronx,10467,Moho,Closed,881
+Brooklyn,11207,Fugas,Closed,874
+Brooklyn,11225,Fugas,Closed,853
+Manhattan,10032,Fugas,Closed,829
+Brooklyn,11221,Fugas,Closed,827
+Brooklyn,11233,Fugas,Closed,823
+Brooklyn,11212,Fugas,Closed,822
+Bronx,10468,Moho,Closed,813
+Brooklyn,11213,Fugas,Closed,785
+Manhattan,10031,Fugas,Closed,750
+Bronx,10460,Fugas,Closed,722
+Brooklyn,11216,Fugas,Closed,711
+Brooklyn,11203,Fugas,Closed,704
+Brooklyn,11208,Fugas,Closed,698
+Bronx,10459,Fugas,Closed,690
+Bronx,10460,Moho,Closed,661
+Brooklyn,11212,Moho,Closed,648
+Brooklyn,11207,Moho,Closed,626
+Manhattan,10027,Fugas,Closed,620
+Bronx,10451,Fugas,Closed,605
+Manhattan,10031,Moho,Closed,586
+Bronx,10459,Moho,Closed,571
+Brooklyn,11233,Moho,Closed,569
+Manhattan,10032,Moho,Closed,560
+Brooklyn,11221,Moho,Closed,558
+Brooklyn,11210,Fugas,Closed,549
+Manhattan,10029,Fugas,Closed,544
+Bronx,10455,Fugas,Closed,539
+Bronx,10462,Fugas,Closed,539
+Bronx,10472,Fugas,Closed,527
+Brooklyn,11238,Fugas,Closed,527
+Queens,11385,Fugas,Closed,523
+Bronx,10466,Fugas,Closed,522
+Manhattan,10040,Fugas,Closed,519
+Brooklyn,11213,Moho,Closed,511
+Brooklyn,11208,Moho,Closed,494
+Brooklyn,11225,Moho,Closed,490
+Bronx,10451,Moho,Closed,484
+Manhattan,10033,Fugas,Closed,483
+Manhattan,10030,Fugas,Closed,483
+Bronx,10462,Moho,Closed,461
+Manhattan,10034,Fugas,Closed,460
+Brooklyn,11216,Moho,Closed,452
+Manhattan,10039,Fugas,Closed,439
+Manhattan,10040,Moho,Closed,439
+Bronx,10463,Fugas,Closed,438
+Manhattan,10026,Fugas,Closed,435
+Manhattan,10025,Fugas,Closed,433
+Brooklyn,11230,Fugas,Closed,431
+Queens,11373,Fugas,Closed,429
+Manhattan,10029,Moho,Closed,429
+Brooklyn,11236,Fugas,Closed,416
+Bronx,10466,Moho,Closed,409
+Manhattan,10035,Fugas,Closed,408
+Bronx,10455,Moho,Closed,407
+Manhattan,10034,Moho,Closed,407
+Manhattan,10027,Moho,Closed,405
+Brooklyn,11237,Fugas,Closed,401
+Brooklyn,11234,Fugas,Closed,382
+Brooklyn,11203,Moho,Closed,382
+Staten Island,10314,Fugas,Closed,379
+Brooklyn,11206,Fugas,Closed,379
+Manhattan,10030,Moho,Closed,378
+Manhattan,10033,Moho,Closed,376
+Brooklyn,11211,Fugas,Closed,374
+Queens,11372,Fugas,Closed,372
+Brooklyn,11235,Fugas,Closed,366
+Brooklyn,11215,Fugas,Closed,364
+Bronx,10469,Fugas,Closed,358
+Bronx,10454,Fugas,Closed,355
+Staten Island,10312,Fugas,Closed,354
+Manhattan,10039,Moho,Closed,353
+Brooklyn,11229,Fugas,Closed,347
+Queens,11691,Fugas,Closed,340
+Queens,11377,Fugas,Closed,338
+Queens,11432,Fugas,Closed,336
+Bronx,10461,Fugas,Closed,334
+Manhattan,10035,Moho,Closed,332
+Bronx,10472,Moho,Closed,331
+Queens,11375,Fugas,Closed,314
+Staten Island,10301,Fugas,Closed,314
+Queens,11691,Moho,Closed,314
+Manhattan,10025,Moho,Closed,305
+Staten Island,10304,Fugas,Closed,303
+Manhattan,10026,Moho,Closed,298
+Queens,11355,Fugas,Closed,291
+Queens,11101,Fugas,Closed,291
+Bronx,10463,Moho,Closed,290
+Brooklyn,11223,Fugas,Closed,289
+Queens,11368,Fugas,Closed,288
+Brooklyn,11214,Fugas,Closed,282
+Brooklyn,11218,Fugas,Closed,281
+Brooklyn,11206,Moho,Closed,275
+Brooklyn,11210,Moho,Closed,274
+Brooklyn,11222,Fugas,Closed,270
+Queens,11354,Fugas,Closed,270
+Brooklyn,11238,Moho,Closed,269
+Bronx,10469,Moho,Closed,269
+Brooklyn,11230,Moho,Closed,264
+Brooklyn,11204,Fugas,Closed,263
+Brooklyn,11209,Fugas,Closed,259
+Bronx,10473,Fugas,Closed,258
+Brooklyn,11237,Moho,Closed,255
+Brooklyn,11219,Fugas,Closed,253
+Manhattan,10037,Fugas,Closed,249
+Staten Island,10306,Fugas,Closed,248
+Queens,11367,Fugas,Closed,246
+Bronx,10454,Moho,Closed,245
+Queens,11385,Moho,Closed,243
+Queens,11372,Moho,Closed,242
+Brooklyn,11236,Moho,Closed,239
+Manhattan,10037,Moho,Closed,237
+Queens,11434,Fugas,Closed,236
+Manhattan,10002,Fugas,Closed,236
+Brooklyn,11220,Fugas,Closed,234
+Queens,11435,Fugas,Closed,231
+Brooklyn,11211,Moho,Closed,228
+Queens,11374,Fugas,Closed,225
+Queens,11412,Fugas,Closed,224
+Brooklyn,11205,Fugas,Closed,223
+Manhattan,10009,Fugas,Closed,218
+Queens,11432,Moho,Closed,216
+Manhattan,10019,Fugas,Closed,205
+Bronx,10474,Fugas,Closed,199
+Brooklyn,11217,Fugas,Closed,198
+Manhattan,10024,Fugas,Closed,189
+Bronx,10473,Moho,Closed,189
+Queens,11368,Moho,Closed,188
+Queens,11102,Fugas,Closed,187
+Brooklyn,11235,Moho,Closed,186
+Staten Island,10301,Moho,Closed,186
+Queens,11422,Fugas,Closed,185
+Queens,11413,Fugas,Closed,185
+Manhattan,10036,Fugas,Closed,182
+Queens,11103,Fugas,Closed,182
+Queens,11378,Fugas,Closed,182
+Queens,11373,Moho,Closed,181
+Queens,11433,Fugas,Closed,180
+Bronx,10461,Moho,Closed,179
+Manhattan,10003,Fugas,Closed,178
+Queens,11418,Fugas,Closed,177
+Queens,11420,Fugas,Closed,174
+Staten Island,10305,Fugas,Closed,173
+Queens,11106,Fugas,Closed,171
+Brooklyn,11214,Moho,Closed,171
+Staten Island,10309,Fugas,Closed,170
+Manhattan,10128,Fugas,Closed,169
+Brooklyn,11201,Fugas,Closed,168
+Queens,11104,Fugas,Closed,167
+Brooklyn,11218,Moho,Closed,167
+Queens,11419,Fugas,Closed,166
+Queens,11423,Fugas,Closed,165
+Queens,11379,Fugas,Closed,162
+Brooklyn,11224,Fugas,Closed,162
+Brooklyn,11220,Moho,Closed,162
+Manhattan,10016,Fugas,Closed,160
+Manhattan,10009,Moho,Closed,159
+Queens,11357,Fugas,Closed,156
+Manhattan,10011,Fugas,Closed,156
+Brooklyn,11229,Moho,Closed,156
+Queens,11369,Fugas,Closed,155
+Staten Island,10303,Fugas,Closed,149
+Manhattan,10023,Fugas,Closed,148
+Brooklyn,11224,Moho,Closed,148
+Queens,11435,Moho,Closed,147
+Manhattan,10001,Fugas,Closed,145
+Staten Island,10308,Fugas,Closed,145
+Queens,11414,Fugas,Closed,145
+Manhattan,10036,Moho,Closed,143
+Bronx,10474,Moho,Closed,143
+Manhattan,10002,Moho,Closed,142
+Queens,11358,Fugas,Closed,141
+Manhattan,10028,Fugas,Closed,140
+Queens,11411,Fugas,Closed,138
+Queens,11367,Moho,Closed,138
+Queens,11434,Moho,Closed,137
+Staten Island,10304,Moho,Closed,137
+Bronx,10470,Fugas,Closed,136
+Queens,11365,Fugas,Closed,136
+Manhattan,10024,Moho,Closed,133
+Brooklyn,11228,Fugas,Closed,132
+Queens,11355,Moho,Closed,131
+Queens,11374,Moho,Closed,129
+Queens,11377,Moho,Closed,129
+Brooklyn,11231,Fugas,Closed,127
+Bronx,10471,Fugas,Closed,127
+Manhattan,10065,Fugas,Closed,126
+Staten Island,10310,Fugas,Closed,126
+Manhattan,10019,Moho,Closed,126
+Brooklyn,11222,Moho,Closed,125
+Queens,11436,Fugas,Closed,124
+Manhattan,10003,Moho,Closed,123
+Brooklyn,11204,Moho,Closed,122
+Manhattan,10022,Fugas,Closed,120
+Brooklyn,11232,Fugas,Closed,120
+Brooklyn,11234,Moho,Closed,120
+Brooklyn,11219,Moho,Closed,119
+Queens,11417,Fugas,Closed,118
+Queens,11364,Fugas,Closed,115
+Queens,11421,Fugas,Closed,115
+Bronx,10465,Fugas,Closed,114
+Queens,11375,Moho,Closed,114
+Brooklyn,11209,Moho,Closed,114
+Bronx,10475,Fugas,Closed,112
+Manhattan,10013,Fugas,Closed,112
+Brooklyn,11223,Moho,Closed,112
+Brooklyn,11205,Moho,Closed,112
+Queens,11105,Fugas,Closed,110
+Queens,11361,Fugas,Closed,110
+Brooklyn,11215,Moho,Closed,110
+Queens,11418,Moho,Closed,109
+Bronx,10470,Moho,Closed,109
+Queens,11692,Fugas,Closed,106
+Queens,11416,Fugas,Closed,106
+Staten Island,10302,Fugas,Closed,106
+Manhattan,10014,Fugas,Closed,105
+Queens,11692,Moho,Closed,104
+Manhattan,10463,Fugas,Closed,102
+Queens,11102,Moho,Closed,102
+Queens,11415,Fugas,Closed,100
+Bronx,10475,Moho,Closed,99
+Manhattan,10016,Moho,Closed,99
+Queens,11106,Moho,Closed,97
+Brooklyn,11249,Fugas,Closed,96
+Queens,11428,Fugas,Closed,96
+Queens,11429,Fugas,Closed,96
+Manhattan,10012,Fugas,Closed,95
+Manhattan,10010,Fugas,Closed,95
+Manhattan,10021,Fugas,Closed,95
+Brooklyn,11201,Moho,Closed,95
+Queens,11354,Moho,Closed,93
+Manhattan,10128,Moho,Closed,91
+Queens,11104,Moho,Closed,90
+Manhattan,10023,Moho,Closed,90
+Manhattan,10011,Moho,Closed,89
+Queens,11370,Fugas,Closed,86
+Queens,11360,Fugas,Closed,85
+Manhattan,10028,Moho,Closed,85
+Queens,11694,Fugas,Closed,83
+Staten Island,10314,Moho,Closed,82
+Brooklyn,11239,Moho,Closed,82
+Brooklyn,11239,Fugas,Closed,81
+Queens,11415,Moho,Closed,81
+Staten Island,10307,Fugas,Closed,79
+Queens,11412,Moho,Closed,77
+Queens,11426,Fugas,Closed,76
+Staten Island,10306,Moho,Closed,76
+Queens,11356,Fugas,Closed,75
+Manhattan,10014,Moho,Closed,73
+Manhattan,10013,Moho,Closed,73
+Queens,11433,Moho,Closed,72
+Brooklyn,11249,Moho,Closed,72
+Manhattan,10021,Moho,Closed,71
+Brooklyn,11232,Moho,Closed,70
+Queens,11693,Fugas,Closed,69
+Staten Island,10312,Moho,Closed,69
+Bronx,10465,Moho,Closed,68
+Queens,11105,Moho,Closed,68
+Staten Island,10303,Moho,Closed,67
+Manhattan,10001,Moho,Closed,65
+Manhattan,10463,Moho,Closed,64
+Brooklyn,11231,Moho,Closed,64
+Manhattan,10012,Moho,Closed,64
+Manhattan,10022,Moho,Closed,63
+Queens,11423,Moho,Closed,63
+Queens,11103,Moho,Closed,63
+Manhattan,10065,Moho,Closed,62
+Queens,11362,Fugas,Closed,61
+Brooklyn,11217,Moho,Closed,61
+Queens,11427,Fugas,Closed,60
+Queens,11365,Moho,Closed,60
+Manhattan,10010,Moho,Closed,60
+Queens,11421,Moho,Closed,57
+Queens,11363,Fugas,Closed,56
+Staten Island,10305,Moho,Closed,54
+Manhattan,10075,Fugas,Closed,53
+Queens,11694,Moho,Closed,53
+Manhattan,10017,Fugas,Closed,52
+Queens,11429,Moho,Closed,52
+Staten Island,10302,Moho,Closed,52
+Manhattan,10075,Moho,Closed,50
+Queens,11366,Fugas,Closed,49
+Queens,11419,Moho,Closed,49
+Queens,11420,Moho,Closed,49
+Queens,11369,Moho,Closed,49
+Bronx,10471,Moho,Closed,49
+Queens,11101,Moho,Closed,48
+Queens,11413,Moho,Closed,47
+Manhattan,10018,Fugas,Closed,44
+Queens,11417,Moho,Closed,43
+Queens,11422,Moho,Closed,42
+Manhattan,10038,Fugas,Closed,41
+Brooklyn,11228,Moho,Closed,39
+Queens,11004,Fugas,Closed,38
+Queens,11416,Moho,Closed,37
+Queens,11358,Moho,Closed,31
+Manhattan,10018,Moho,Closed,30
+Queens,11378,Moho,Closed,29
+Queens,11361,Moho,Closed,29
+Staten Island,10310,Moho,Closed,29
+Queens,11436,Moho,Closed,28
+Queens,11356,Moho,Closed,28
+Manhattan,10044,Moho,Closed,26
+Bronx,10464,Fugas,Closed,25
+Manhattan,10044,Fugas,Closed,24
+Queens,11364,Moho,Closed,24
+Queens,11414,Moho,Closed,24
+Queens,11379,Moho,Closed,24
+Queens,11357,Moho,Closed,22
+Queens,11428,Moho,Closed,22
+Queens,11693,Moho,Closed,22
+Manhattan,10007,Fugas,Closed,21
+Manhattan,10038,Moho,Closed,21
+Queens,11427,Moho,Closed,21
+Staten Island,10309,Moho,Closed,18
+Manhattan,10017,Moho,Closed,17
+Manhattan,10069,Moho,Closed,17
+Bronx,10472,Fugas,In Progress,16
+Queens,11370,Moho,Closed,16
+Brooklyn,11213,Fugas,Open,13
+Manhattan,10005,Fugas,Closed,12
+Bronx,10469,Fugas,In Progress,12
+Queens,11360,Moho,Closed,12
+Staten Island,10308,Moho,Closed,12
+Bronx,10466,Fugas,In Progress,11
+Queens,11411,Moho,Closed,11
+Staten Island,10307,Moho,Closed,11
+Queens,11001,Fugas,Closed,10
+Bronx,10465,Fugas,In Progress,10
+Manhattan,10069,Fugas,Closed,10
+Bronx,10462,Fugas,In Progress,10
+Queens,11366,Moho,Closed,10
+Queens,11426,Moho,Closed,10
+Bronx,10473,Fugas,In Progress,9
+Brooklyn,11236,Fugas,In Progress,9
+Brooklyn,11235,Fugas,In Progress,9
+Bronx,10467,Fugas,In Progress,9
+Brooklyn,11234,Fugas,In Progress,9
+Manhattan,10004,Fugas,Closed,8
+Brooklyn,11229,Fugas,In Progress,8
+Manhattan,10005,Moho,Closed,8
+Manhattan,10007,Moho,Closed,8
+Bronx,10457,Fugas,In Progress,7
+Manhattan,10006,Fugas,Closed,7
+Bronx,10463,Fugas,In Progress,7
+Bronx,10453,Fugas,In Progress,7
+Bronx,10456,Fugas,In Progress,7
+Manhattan,10282,Moho,Closed,7
+Manhattan,10280,Moho,Closed,7
+Brooklyn,11215,Fugas,In Progress,6
+Queens,11385,Fugas,In Progress,6
+Queens,11040,Fugas,Closed,6
+Brooklyn,11226,Fugas,Open,6
+Bronx,10459,Fugas,In Progress,6
+Bronx,10457,Fugas,Open,6
+Queens,11378,Fugas,Started,6
+Brooklyn,11225,Fugas,Open,6
+Brooklyn,11208,Fugas,In Progress,6
+Queens,11385,Fugas,Started,6
+Bronx,10464,Moho,Closed,6
+Brooklyn,11213,Moho,Open,6
+Brooklyn,11226,Moho,Open,6
+Manhattan,10280,Fugas,Closed,5
+Brooklyn,11237,Fugas,In Progress,5
+Brooklyn,11233,Fugas,In Progress,5
+Brooklyn,11237,Fugas,Open,5
+Brooklyn,11218,Fugas,In Progress,5
+Bronx,10455,Fugas,In Progress,5
+Manhattan,10031,Fugas,In Progress,5
+Brooklyn,11203,Fugas,Open,5
+Bronx,10452,Fugas,In Progress,5
+Brooklyn,11211,Fugas,In Progress,5
+Manhattan,10006,Moho,Closed,5
+Queens,11363,Moho,Closed,5
+Manhattan,10026,Moho,Open,5
+Manhattan,10001,Fugas,In Progress,4
+Brooklyn,11216,Fugas,Open,4
+Brooklyn,11209,Fugas,In Progress,4
+Bronx,10452,Fugas,Open,4
+Brooklyn,11221,Fugas,Open,4
+Bronx,10468,Fugas,In Progress,4
+Bronx,10458,Fugas,In Progress,4
+Queens,11363,Fugas,Started,4
+Manhattan,10026,Fugas,Open,4
+Queens,11691,Fugas,In Progress,4
+Manhattan,10009,Fugas,In Progress,4
+Bronx,10466,Fugas,Open,4
+Brooklyn,11222,Fugas,In Progress,4
+Queens,11354,Fugas,In Progress,4
+Bronx,10475,Fugas,In Progress,4
+Brooklyn,11206,Fugas,Open,4
+Brooklyn,11220,Fugas,In Progress,4
+Queens,11412,Fugas,In Progress,4
+Brooklyn,11203,Fugas,In Progress,4
+Bronx,10471,Fugas,In Progress,4
+Manhattan,10037,Fugas,Open,4
+Manhattan,10027,Fugas,Open,4
+Bronx,10467,Moho,Open,4
+Manhattan,10004,Moho,Closed,4
+Queens,11372,Fugas,Started,3
+Queens,11378,Fugas,In Progress,3
+Queens,11379,Fugas,Started,3
+Brooklyn,11232,Fugas,In Progress,3
+Bronx,10474,Fugas,In Progress,3
+Brooklyn,11207,Fugas,In Progress,3
+Queens,11362,Fugas,Started,3
+Manhattan,10032,Fugas,In Progress,3
+Bronx,10461,Fugas,Started,3
+Brooklyn,11204,Fugas,Open,3
+Bronx,10460,Fugas,In Progress,3
+Brooklyn,11224,Fugas,Open,3
+Brooklyn,11228,Fugas,In Progress,3
+Queens,11358,Fugas,Started,3
+Brooklyn,11220,Fugas,Open,3
+Brooklyn,11234,Fugas,Open,3
+Brooklyn,11204,Fugas,In Progress,3
+Brooklyn,11221,Fugas,In Progress,3
+Bronx,10464,Fugas,In Progress,3
+Bronx,10451,Fugas,Open,3
+Manhattan,10034,Fugas,Open,3
+Queens,11412,Fugas,Open,3
+Queens,11365,Fugas,Started,3
+Queens,11357,Fugas,Started,3
+Queens,11004,Fugas,Started,3
+Brooklyn,11217,Fugas,In Progress,3
+Brooklyn,11214,Fugas,In Progress,3
+Bronx,10458,Fugas,Open,3
+Queens,11357,Fugas,In Progress,3
+Brooklyn,11249,Fugas,In Progress,3
+Queens,11423,Fugas,Started,3
+Brooklyn,11222,Fugas,Open,3
+Manhattan,10021,Fugas,In Progress,3
+Queens,11434,Fugas,In Progress,3
+Manhattan,10040,Fugas,Open,3
+Bronx,10453,Fugas,Open,3
+Queens,11101,Fugas,In Progress,3
+Brooklyn,11213,Fugas,In Progress,3
+Brooklyn,11223,Fugas,In Progress,3
+Manhattan,10028,Fugas,In Progress,3
+Queens,11354,Fugas,Started,3
+Manhattan,10029,Fugas,Open,3
+Queens,11373,Fugas,Started,3
+Brooklyn,11237,Moho,Open,3
+Brooklyn,11233,Moho,Open,3
+Bronx,10453,Moho,Open,3
+Brooklyn,11221,Moho,Open,3
+Manhattan,10031,Moho,Open,3
+Queens,11004,Moho,Closed,3
+Bronx,10466,Moho,Open,3
+Bronx,10461,Moho,Open,3
+Bronx,10456,Moho,Open,3
+Brooklyn,11225,Moho,Open,3
+Bronx,10454,Moho,Open,3
+Bronx,10451,Fugas,Started,2
+Brooklyn,11229,Fugas,Started,2
+Manhattan,10019,Fugas,In Progress,2
+Brooklyn,11211,Fugas,Open,2
+Manhattan,10017,Fugas,In Progress,2
+Queens,11375,Fugas,In Progress,2
+Bronx,10456,Fugas,Started,2
+Manhattan,10065,Fugas,Started,2
+Brooklyn,11235,Fugas,Open,2
+Queens,11102,Fugas,Started,2
+Brooklyn,11226,Fugas,In Progress,2
+Bronx,10469,Fugas,Started,2
+Queens,11374,Fugas,Started,2
+Brooklyn,11233,Fugas,Open,2
+Queens,11368,Fugas,Started,2
+Bronx,10473,Fugas,Started,2
+Queens,11105,Fugas,Started,2
+Bronx,10461,Fugas,Open,2
+Queens,11414,Fugas,Started,2
+Queens,11420,Fugas,Started,2
+Brooklyn,11206,Fugas,In Progress,2
+Bronx,10469,Fugas,Open,2
+Manhattan,10032,Fugas,Open,2
+Brooklyn,11225,Fugas,In Progress,2
+Manhattan,10112,Fugas,Closed,2
+Brooklyn,11201,Fugas,Open,2
+Brooklyn,11215,Fugas,Open,2
+Bronx,10451,Fugas,In Progress,2
+Queens,11429,Fugas,In Progress,2
+Queens,11413,Fugas,In Progress,2
+Brooklyn,11216,Fugas,In Progress,2
+Queens,11101,Fugas,Started,2
+Queens,11361,Fugas,Started,2
+Queens,11367,Fugas,Started,2
+Bronx,10470,Fugas,Open,2
+Manhattan,10155,Fugas,Closed,2
+Bronx,10474,Fugas,Open,2
+Queens,11365,Fugas,In Progress,2
+Bronx,10465,Fugas,Open,2
+Queens,11104,Fugas,In Progress,2
+Manhattan,10036,Fugas,In Progress,2
+Staten Island,10306,Fugas,In Progress,2
+Queens,11109,Fugas,Closed,2
+Queens,11355,Fugas,Started,2
+Brooklyn,11223,Fugas,Open,2
+Queens,11428,Fugas,In Progress,2
+Queens,11419,Fugas,In Progress,2
+Brooklyn,11239,Fugas,In Progress,2
+Bronx,10465,Fugas,Started,2
+Queens,11356,Fugas,Started,2
+Brooklyn,11229,Fugas,Open,2
+Queens,11416,Fugas,Started,2
+Manhattan,10034,Fugas,In Progress,2
+Brooklyn,11230,Fugas,In Progress,2
+Bronx,10472,Fugas,Open,2
+Queens,11693,Fugas,Started,2
+Brooklyn,11219,Fugas,In Progress,2
+Staten Island,10310,Fugas,In Progress,2
+Queens,11426,Fugas,Started,2
+Manhattan,10011,Fugas,In Progress,2
+Manhattan,10020,Fugas,Closed,2
+Queens,11368,Fugas,In Progress,2
+Brooklyn,11212,Fugas,Open,2
+Queens,11106,Fugas,In Progress,2
+Queens,11104,Fugas,Started,2
+Queens,11694,Fugas,Started,2
+Queens,11432,Fugas,Started,2
+Bronx,10471,Fugas,Started,2
+Brooklyn,11201,Fugas,In Progress,2
+Bronx,10461,Fugas,In Progress,2
+Brooklyn,11212,Fugas,In Progress,2
+Queens,11691,Fugas,Started,2
+Manhattan,10023,Fugas,In Progress,2
+Brooklyn,11222,Fugas,Started,2
+Bronx,10467,Fugas,Open,2
+Manhattan,10016,Fugas,In Progress,2
+Bronx,10468,Fugas,Open,2
+Brooklyn,11207,Fugas,Open,2
+Queens,11358,Fugas,In Progress,2
+Bronx,10467,Fugas,Started,2
+Bronx,10454,Fugas,In Progress,2
+Manhattan,10003,Fugas,In Progress,2
+Manhattan,10128,Fugas,Open,2
+Queens,11375,Fugas,Started,2
+Manhattan,10012,Fugas,Open,2
+Bronx,10472,Fugas,Started,2
+Brooklyn,11209,Fugas,Open,2
+Brooklyn,11231,Fugas,Open,2
+Bronx,10460,Moho,Open,2
+Manhattan,10165,Moho,Closed,2
+Queens,11422,Moho,Open,2
+Manhattan,10040,Moho,Open,2
+Bronx,10462,Moho,Open,2
+Bronx,10457,Moho,Open,2
+Bronx,10452,Moho,Open,2
+Manhattan,10029,Moho,Open,2
+Queens,11040,Moho,Closed,2
+Brooklyn,11208,Moho,Open,2
+Queens,11109,Moho,Closed,2
+Brooklyn,11216,Fugas,Started,1
+Queens,11102,Fugas,Open,1
+Manhattan,10004,Fugas,In Progress,1
+Staten Island,10307,Fugas,In Progress,1
+Manhattan,10030,Fugas,Started,1
+Queens,11377,Fugas,Started,1
+Queens,11422,Fugas,Started,1
+Brooklyn,11231,Fugas,In Progress,1
+Manhattan,10027,Fugas,In Progress,1
+Brooklyn,11235,Fugas,Started,1
+Queens,11106,Fugas,Started,1
+Bronx,10454,Fugas,Open,1
+Queens,11694,Fugas,In Progress,1
+Queens,11429,Fugas,Started,1
+Queens,11411,Fugas,In Progress,1
+Manhattan,10023,Fugas,Started,1
+Bronx,10467,Fugas,Assigned,1
+Staten Island,10314,Fugas,In Progress,1
+Bronx,10473,Fugas,Assigned,1
+Queens,11417,Fugas,In Progress,1
+Queens,11369,Fugas,Started,1
+Manhattan,10013,Fugas,In Progress,1
+Manhattan,10121,Fugas,Closed,1
+Manhattan,10036,Fugas,Started,1
+Queens,11419,Fugas,Started,1
+Manhattan,10173,Fugas,Closed,1
+Manhattan,10103,Fugas,Closed,1
+Staten Island,10303,Fugas,Open,1
+Staten Island,10304,Fugas,In Progress,1
+Manhattan,10153,Fugas,Closed,1
+Queens,11370,Fugas,Started,1
+Staten Island,10312,Fugas,Open,1
+Staten Island,10308,Fugas,In Progress,1
+Brooklyn,11201,Fugas,Started,1
+Manhattan,10065,Fugas,In Progress,1
+Bronx,10469,Fugas,Assigned,1
+Staten Island,10309,Fugas,In Progress,1
+Queens,11692,Fugas,Open,1
+Brooklyn,11208,Fugas,Open,1
+Manhattan,10041,Fugas,Closed,1
+Brooklyn,11236,Fugas,Open,1
+Queens,11433,Fugas,In Progress,1
+Brooklyn,11218,Fugas,Open,1
+Brooklyn,11238,Fugas,Open,1
+Manhattan,10022,Fugas,Assigned,1
+Bronx,10452,Fugas,Started,1
+Queens,11426,Fugas,In Progress,1
+Manhattan,10028,Fugas,Open,1
+Manhattan,10025,Fugas,Open,1
+Staten Island,10302,Fugas,Open,1
+Brooklyn,11210,Fugas,Open,1
+Queens,11379,Fugas,In Progress,1
+Bronx,10454,Fugas,Assigned,1
+Brooklyn,11219,Fugas,Open,1
+Manhattan,10010,Fugas,Started,1
+Manhattan,10022,Fugas,In Progress,1
+Queens,11103,Fugas,Started,1
+Queens,11105,Fugas,In Progress,1
+Staten Island,10301,Fugas,Open,1
+Manhattan,10022,Fugas,Open,1
+Queens,11413,Fugas,Started,1
+Manhattan,10168,Fugas,In Progress,1
+Queens,11364,Fugas,Started,1
+Brooklyn,11224,Fugas,In Progress,1
+Queens,11377,Fugas,In Progress,1
+Queens,11366,Fugas,In Progress,1
+Queens,11208,Fugas,Closed,1
+Manhattan,10032,Fugas,Started,1
+Bronx,10462,Fugas,Open,1
+Bronx,10468,Fugas,Assigned,1
+Queens,11697,Fugas,Closed,1
+Manhattan,10282,Fugas,Closed,1
+Manhattan,10024,Fugas,Started,1
+Brooklyn,11207,Fugas,Started,1
+Bronx,10473,Fugas,Open,1
+Queens,11435,Fugas,In Progress,1
+Queens,11411,Fugas,Started,1
+Queens,11427,Fugas,Started,1
+Bronx,10453,Fugas,Started,1
+Manhattan,10033,Fugas,In Progress,1
+Queens,11428,Fugas,Started,1
+Staten Island,10301,Fugas,Started,1
+Manhattan,10038,Fugas,In Progress,1
+Staten Island,10305,Fugas,In Progress,1
+Bronx,10463,Fugas,Started,1
+Manhattan,10031,Fugas,Assigned,1
+Brooklyn,11217,Fugas,Open,1
+Manhattan,10033,Fugas,Started,1
+Bronx,10463,Fugas,Open,1
+Manhattan,10118,Fugas,Closed,1
+Staten Island,10312,Fugas,In Progress,1
+Bronx,10458,Fugas,Started,1
+Queens,11360,Fugas,Started,1
+Bronx,10468,Fugas,Started,1
+Brooklyn,11238,Fugas,In Progress,1
+Brooklyn,11213,Fugas,Started,1
+Queens,11422,Fugas,Open,1
+Manhattan,10002,Fugas,Started,1
+Queens,11691,Fugas,Open,1
+Queens,11356,Fugas,In Progress,1
+Queens,11102,Fugas,In Progress,1
+Queens,11359,Fugas,Closed,1
+Manhattan,10035,Fugas,In Progress,1
+Brooklyn,11205,Fugas,In Progress,1
+Brooklyn,11220,Fugas,Started,1
+Queens,11432,Fugas,In Progress,1
+Queens,11040,Fugas,In Progress,1
+Bronx,10455,Fugas,Open,1
+Manhattan,10167,Fugas,Closed,1
+Queens,11372,Fugas,In Progress,1
+Queens,11005,Fugas,Closed,1
+Queens,11004,Fugas,In Progress,1
+Brooklyn,11233,Fugas,Started,1
+Manhattan,10001,Fugas,Started,1
+Brooklyn,11249,Fugas,Started,1
+Queens,11423,Fugas,In Progress,1
+Queens,11370,Fugas,In Progress,1
+Manhattan,10033,Fugas,Open,1
+Bronx,10459,Fugas,Started,1
+Bronx,10471,Fugas,Open,1
+Queens,11692,Fugas,In Progress,1
+Queens,11434,Fugas,Open,1
+Queens,11416,Fugas,In Progress,1
+Manhattan,10022,Fugas,Started,1
+Manhattan,10024,Fugas,In Progress,1
+Brooklyn,11231,Fugas,Started,1
+Bronx,10466,Fugas,Assigned,1
+Bronx,10460,Fugas,Started,1
+Manhattan,10012,Fugas,Started,1
+Manhattan,10009,Fugas,Started,1
+Manhattan,10128,Moho,Open,1
+Brooklyn,11216,Moho,Open,1
+Brooklyn,11229,Moho,Open,1
+Queens,11371,Moho,Closed,1
+Queens,11362,Moho,Closed,1
+Queens,11373,Moho,Open,1
+Queens,11105,Moho,Open,1
+Queens,11412,Moho,Open,1
+Brooklyn,11220,Moho,In Progress,1
+Brooklyn,11203,Moho,Open,1
+Queens,11364,Moho,Open,1
+Brooklyn,11206,Moho,Open,1
+Queens,11385,Moho,In Progress,1
+Queens,11375,Moho,Open,1
+Bronx,10460,Moho,Assigned,1
+Brooklyn,11235,Moho,Open,1
+Bronx,10468,Moho,Open,1
+Brooklyn,11212,Moho,Open,1
+Manhattan,10032,Moho,Open,1
+Queens,11691,Moho,Open,1
+Staten Island,10303,Moho,Open,1
+Manhattan,10037,Moho,Open,1
+Bronx,10459,Moho,Open,1
+Manhattan,10162,Moho,Closed,1
+Queens,11001,Moho,Closed,1
+Bronx,10472,Moho,Open,1
+Queens,11367,Moho,Open,1
+Queens,11101,Moho,Open,1
+Staten Island,10310,Moho,Open,1
+Manhattan,10030,Moho,Open,1
+Brooklyn,11223,Moho,Open,1
+Brooklyn,11210,Moho,Open,1
+Bronx,10803,Moho,Closed,1
+Brooklyn,11207,Moho,Open,1
+Manhattan,10033,Moho,Open,1
+Queens,11435,Moho,Open,1
+Bronx,10473,Moho,Open,1
