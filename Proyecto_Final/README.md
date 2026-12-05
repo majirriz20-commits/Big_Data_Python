@@ -1,8 +1,9 @@
 # Reportes de vivienda NYC 311: Fugas de agua vs. Moho (2025)
 
-**Materia:** Tópicos de Big Data | **Semestre:** Ago–Dic 2026
-**Profesora:** María Lizette López Muñoz
-**Integrantes:** María José Hernández Gutiérrez y María José Moreno López
+- **Materia:** Tópicos de Big Data
+- **Semestre:** Ago–Dic 2026
+- **Profesora:** María Lizette López Muñoz
+- **Integrantes:** María José Hernández Gutiérrez y María José Moreno López
 
 ## Descripción
 Análisis de los reportes de fugas de agua y moho en viviendas de Nueva York durante 2025, a partir del sistema 311. El objetivo es identificar las áreas con mayor recurrencia de estos problemas.
